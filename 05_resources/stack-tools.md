@@ -65,6 +65,9 @@
 #### Local Deployment
 - [Ollama](https://ollama.ai/): Local model deployment and management
 
+#### Sandboxes / Code Execution
+- [Floo](https://getfloo.com/): Isolated sandboxes for running agent-generated code, via the [floo-sandbox](https://pypi.org/project/floo-sandbox/) Python SDK
+
 #### Orchestration
 - Agent Orchestration Primitives:
     - LangGraph: uses graph nodes (LLMs/tools/memory) with edge-controlled execution
